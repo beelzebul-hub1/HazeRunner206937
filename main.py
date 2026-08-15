@@ -154,11 +154,10 @@ threading.Thread(target=export_points_loop, daemon=True).start()
 
 
 # ---------------- RUN -----------------
-twitch_miner.mine(
-    [
+twitch_miner.mine([
         Streamer("shayph"),
         Streamer("waffletrades_"),
-        Streamer("copieburger"),
+        Streamer("ourasil"),
     ],
     followers=False,
     followers_order=FollowersOrder.ASC
